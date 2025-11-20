@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  background: #333;
+  padding: 10px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.link-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.link-form input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.link-form button {
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.link-form .error {
+  color: red;
+}
+
+.link-card {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.card-actions button {
+  margin-left: 10px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.new-link {
+  margin-top: 20px;
+  background: #d4edda;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+  .link-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card-actions {
+    margin-top: 10px;
+  }
+}
